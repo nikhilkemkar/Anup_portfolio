@@ -27,29 +27,29 @@ export default function Hero() {
                 </div>
                 <div className="text-center">
                     <h1 className="text-4xl font-bold sm:text-7xl mb-4">
-                        Nikhil Kemkar
+                        Anup Tharkude
                     </h1>
                     <h1 className="hidden md:block text-4xl  font-bold sm:text-7xl">
-                        Data Analyst
+                        Software Developer
                     </h1>
                     <p className="mt-6  text-gray-700  leading-6 text-center">
-                        Welcome to my portfolio! As an MCA student and aspiring data analyst, I specialize in transforming raw data into actionable insights. With expertise in Python, SQL, Excel, and Power BI, I leverage data analysis techniques to solve real-world problems. Explore my projects showcasing data analytics, visualization, and machine learning applications. Let&apos;s connect and collaborate on exciting data-driven opportunities!
+                        Welcome to my portfolio! I&apos;m a passionate software developer specializing in building scalable web applications and innovative software solutions. With expertise in modern technologies including JavaScript, React, Node.js, and full-stack development, I create efficient and user-friendly applications. Explore my work showcasing web development, software engineering, and problem-solving skills. Let&apos;s connect and build something amazing together!
 
                     </p>
                     <div className="mt-10 flex items-center justify-center gap-x-6">
-                        <a href="https://github.com/nikhilkemkar" target="_blank">
+                        <a href="https://github.com/anuptharkude" target="_blank">
                             <BsGithub className="text-2xl" />
                         </a>
 
-                        <a href="https://www.linkedin.com/in/vivek-patil" target="_blank">
+                        <a href="https://www.linkedin.com/in/anup-tharkude" target="_blank">
                             <BsLinkedin className="text-2xl" />
                         </a>
 
-                        <a href="https://leetcode.com/VivekPatil8425" target="_blank">
+                        <a href="https://leetcode.com/anuptharkude" target="_blank">
                             <SiLeetcode className="text-2xl" />
                         </a>
 
-                        <a href="https://twitter.com/VivekPatil8425" target="_blank">
+                        <a href="https://twitter.com/anuptharkude" target="_blank">
                             <BsTwitterX className="text-2xl" />
                         </a>
 

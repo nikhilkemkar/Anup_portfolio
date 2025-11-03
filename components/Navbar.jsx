@@ -30,9 +30,9 @@ const Navbar = () => {
 
             <Link href="/" className="flex items-center gap-4">
                 <div className=" bg-gray-800 text-white  rounded-full font-bold text-3xl py-1.5 px-3 ">
-                    N
+                    A
                 </div>
-                <p className=" text-lg hidden md:block">Nikhil Kemkar</p>
+                <p className=" text-lg hidden md:block">Anup Tharkude</p>
             </Link>
 
             <div>
